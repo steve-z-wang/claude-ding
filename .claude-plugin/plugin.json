@@ -1,0 +1,9 @@
+{
+  "name": "claude-ding",
+  "description": "Plays a ding sound when Claude finishes a task. Cross-platform: macOS, Linux, Windows.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Steve Wang",
+    "url": "https://github.com/steve-z-wang"
+  }
+}

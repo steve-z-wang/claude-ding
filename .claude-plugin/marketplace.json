@@ -1,0 +1,14 @@
+{
+  "name": "claude-ding",
+  "owner": {
+    "name": "Steve Wang",
+    "url": "https://github.com/steve-z-wang"
+  },
+  "plugins": [
+    {
+      "name": "claude-ding",
+      "source": "./",
+      "description": "Plays a ding sound when Claude finishes a task"
+    }
+  ]
+}
